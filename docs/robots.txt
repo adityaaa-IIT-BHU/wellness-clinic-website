@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://adityaaa-iit-bhu.github.io/wellness-clinic-website/sitemap.xml

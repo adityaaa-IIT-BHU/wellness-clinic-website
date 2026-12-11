@@ -90,3 +90,20 @@ No patient testimonials, no before/after photos, no "best" or "guaranteed result
 ## Version 1.6 notes
 
 - HealthPlix inside a frame failed (its date picker showed "Please select the future date"; it works when opened directly). The Book page now has a "Book on HealthPlix" button that opens it in a new tab (`embedBooking.mode` = `"link"`). Set `"frame"` to try the in-page version again.
+
+## GitHub Pages version (static)
+
+`docs/` is a static copy of the site served by GitHub Pages at https://adityaaa-iit-bhu.github.io/wellness-clinic-website/.
+GitHub Pages cannot run `server.js`, so in this version:
+
+- The booking and contact forms open WhatsApp with the patient's details filled in (the patient must press Send). Nothing is saved on the website and there is no `/admin`.
+- Times shown are the clinic's normal slots; the site cannot know which are already taken, so the clinic confirms.
+
+After changing pages, articles or `config/clinic.json`, rebuild and push:
+
+```
+node build-static.js
+git add -A && git commit -m "Rebuild site" && git push
+```
+
+For a custom domain, build with `BASE_PATH= SITE_URL=https://your-domain node build-static.js`.
