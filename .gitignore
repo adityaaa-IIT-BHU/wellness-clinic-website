@@ -9,3 +9,8 @@ data/*
 
 node_modules/
 .DS_Store
+
+# Firebase
+firebase-debug.log
+.firebase/
+public-firebase/

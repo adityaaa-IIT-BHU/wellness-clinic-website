@@ -1,0 +1,12 @@
+{
+  "hosting": {
+    "site": "wellness-clinic-laxminagar",
+    "public": "public-firebase",
+    "cleanUrls": true,
+    "trailingSlash": false,
+    "ignore": ["firebase.json", "**/.*"],
+    "headers": [
+      { "source": "**/*.@(css|js|png|jpg|svg)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=3600" }] }
+    ]
+  }
+}

@@ -107,3 +107,12 @@ git add -A && git commit -m "Rebuild site" && git push
 ```
 
 For a custom domain, build with `BASE_PATH= SITE_URL=https://your-domain node build-static.js`.
+
+## Firebase Hosting
+
+Also live at https://wellness-clinic-laxminagar.web.app (site `wellness-clinic-laxminagar` in Firebase project `aditya-board`). Same static version as GitHub Pages, built at the site root:
+
+```
+OUT_DIR=public-firebase BASE_PATH= SITE_URL=https://wellness-clinic-laxminagar.web.app node build-static.js
+firebase deploy --only hosting:wellness-clinic-laxminagar
+```

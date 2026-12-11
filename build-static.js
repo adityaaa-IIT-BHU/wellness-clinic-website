@@ -16,7 +16,7 @@ const path = require('path');
 const { spawn } = require('child_process');
 
 const ROOT = __dirname;
-const OUT = path.join(ROOT, 'docs');
+const OUT = path.resolve(ROOT, process.env.OUT_DIR || 'docs');
 const BASE = (process.env.BASE_PATH ?? '/wellness-clinic-website').replace(/\/$/, '');
 const SITE_URL = process.env.SITE_URL || `https://adityaaa-iit-bhu.github.io${BASE}`;
 const PORT = 3900 + Math.floor(Math.random() * 90);
@@ -81,7 +81,7 @@ function rewrite(html, route) {
     fs.writeFileSync(path.join(OUT, '.nojekyll'), '');
     // the admin page has nothing to show without the server
     fs.rmSync(path.join(OUT, 'js', 'admin.js'), { force: true });
-    console.log(`Built ${routes.length} pages into docs/ for ${SITE_URL}`);
+    console.log(`Built ${routes.length} pages into ${path.relative(ROOT, OUT)}/ for ${SITE_URL}`);
   } finally {
     srv.kill();
     fs.rmSync(dataDir, { recursive: true, force: true });
