@@ -1,0 +1,191 @@
+<section class="cos-hero">
+  <div class="container cos-hero-grid">
+    <div>
+      <p class="eyebrow eyebrow-gold">Cosmetic Gynecology · Non-surgical</p>
+      <h1>Intimate wellness, with advanced laser care</h1>
+      <p class="lead">Private, doctor-led, non-surgical treatments by {{clinic.doctor}}, who holds a Diploma in Cosmetic Gynecology.</p>
+      <div class="btn-row">
+        <a class="btn btn-gold" href="/book?type=cosmetic">[[calendar]] Book a Private Consultation</a>
+        <a class="btn btn-outline-light" href="tel:{{clinic.telHref}}">[[phone]] {{clinic.phoneDisplay}}</a>
+      </div>
+    </div>
+    <div class="cos-hero-art" aria-hidden="true">
+      <svg viewBox="0 0 200 200" focusable="false">
+        <circle cx="100" cy="100" r="92" fill="rgba(255,255,255,.08)" stroke="#f2d27a" stroke-width="2"/>
+        <g fill="rgba(255,255,255,.12)" stroke="#f2d27a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+          <path d="M100 38 C128 76 128 118 100 148 C72 118 72 76 100 38Z"/>
+          <path transform="rotate(-38 100 148)" d="M100 48 C124 80 124 118 100 148 C76 118 76 80 100 48Z"/>
+          <path transform="rotate(38 100 148)" d="M100 48 C124 80 124 118 100 148 C76 118 76 80 100 48Z"/>
+          <path transform="rotate(-72 100 148)" d="M100 62 C118 88 118 120 100 148 C82 120 82 88 100 62Z"/>
+          <path transform="rotate(72 100 148)" d="M100 62 C118 88 118 120 100 148 C82 120 82 88 100 62Z"/>
+        </g>
+        <path d="M60 158 Q100 172 140 158" fill="none" stroke="#f2d27a" stroke-width="3" stroke-linecap="round"/>
+        <g fill="#f2d27a"><circle cx="150" cy="52" r="3"/><circle cx="48" cy="70" r="2.5"/><path d="M158 84l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/></g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- TODO (confirm with doctor): edit the procedure list below. Device name is set in config/clinic.json -> laserName. Avoid "world-class", "best" or regulatory-approval claims unless they can be documented. -->
+<section class="tech-band">
+  <div class="container">
+    <div class="tech-head">
+      <p class="eyebrow eyebrow-gold">Our technology</p>
+      <h2>Advanced laser technology, delivered with care</h2>
+      <p>Laser treatments are performed with the <strong>{{clinic.laserName}}</strong>, a multi-wavelength (Triac), non-ablative, high-watt gynecological laser designed for gentle, comfortable, non-surgical care.</p>
+    </div>
+    <ul class="tech-grid">
+      <li>[[sparkle]]<strong>{{clinic.laserName}} laser</strong><span>Multi-wavelength (Triac), non-ablative</span></li>
+      <li>[[check]]<strong>No cuts, no stitches</strong><span>Completely non-surgical</span></li>
+      <li>[[clock]]<strong>Short sessions</strong><span>Usually little or no downtime</span></li>
+      <li>[[shield]]<strong>Private &amp; doctor-led</strong><span>By a gynecologist, in confidence</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <h2>Non-surgical procedures</h2>
+      <p>The exact technique is confirmed at your consultation.</p>
+    </div>
+    <div class="proc-grid">
+
+      <article class="proc-card c1">
+        <div class="proc-art">
+          <svg viewBox="0 0 320 150" aria-hidden="true" focusable="false">
+            <defs><linearGradient id="gL" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c2287f"/><stop offset="1" stop-color="#4a1245"/></linearGradient></defs>
+            <rect width="320" height="150" fill="url(#gL)"/>
+            <rect y="96" width="320" height="18" fill="#f8d3e3"/><rect y="114" width="320" height="18" fill="#ee9fc3"/><rect y="132" width="320" height="18" fill="#d9669f"/>
+            <path d="M0 123q10-9 20 0t20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0" fill="none" stroke="#fff" stroke-width="2" opacity=".85"/>
+            <rect x="126" y="10" width="68" height="28" rx="9" fill="#fff"/><rect x="148" y="38" width="24" height="12" rx="3" fill="#ead6e5"/>
+            <g stroke="#ffd96b" stroke-width="3" stroke-linecap="round"><line x1="138" y1="58" x2="138" y2="92"/><line x1="152" y1="58" x2="152" y2="100"/><line x1="166" y1="58" x2="166" y2="100"/><line x1="180" y1="58" x2="180" y2="92"/></g>
+            <g fill="#ffd96b"><circle cx="138" cy="96" r="4"/><circle cx="152" cy="104" r="4"/><circle cx="166" cy="104" r="4"/><circle cx="180" cy="96" r="4"/></g>
+            <g fill="#fff"><path d="M60 52l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/><path d="M262 40l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></g>
+          </svg>
+        </div>
+        <div class="proc-body">
+          <span class="tag">Laser</span>
+          <h3>Laser vaginal rejuvenation</h3>
+          <p>Gentle, non-ablative laser energy warms the tissue to encourage the body's own collagen renewal.</p>
+          <p><strong>May help with:</strong> looseness, dryness and mild urine leakage.</p>
+          <ul class="meta-chips"><li>15–30 min</li><li>Little downtime</li><li>Series as advised</li></ul>
+        </div>
+      </article>
+
+      <article class="proc-card c2">
+        <div class="proc-art">
+          <svg viewBox="0 0 320 150" aria-hidden="true" focusable="false">
+            <defs><linearGradient id="gR" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7d4fc7"/><stop offset="1" stop-color="#3b2278"/></linearGradient></defs>
+            <rect width="320" height="150" fill="url(#gR)"/>
+            <rect y="104" width="320" height="16" fill="#e5d8f7"/><rect y="120" width="320" height="16" fill="#c9b2ee"/><rect y="136" width="320" height="14" fill="#a98adf"/>
+            <circle cx="160" cy="26" r="16" fill="#fff"/><circle cx="160" cy="26" r="7" fill="#7d4fc7"/>
+            <g fill="none" stroke="#ffe08a" stroke-width="3" stroke-linecap="round"><path d="M126 50q34 24 68 0"/><path d="M108 64q52 40 104 0" opacity=".8"/><path d="M90 78q70 52 140 0" opacity=".6"/></g>
+            <g fill="#fff"><circle cx="48" cy="40" r="3"/><circle cx="276" cy="60" r="3"/><path d="M270 22l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></g>
+          </svg>
+        </div>
+        <div class="proc-body">
+          <span class="tag">Radiofrequency / Laser</span>
+          <h3>Labial &amp; vulvar rejuvenation</h3>
+          <p>Energy-based care with no cutting, to improve skin tone and texture of the external area.</p>
+          <p><strong>May help with:</strong> laxity, dryness, comfort and confidence.</p>
+          <ul class="meta-chips"><li>20–30 min</li><li>Minimal downtime</li><li>As advised</li></ul>
+        </div>
+      </article>
+
+      <article class="proc-card c3">
+        <div class="proc-art">
+          <svg viewBox="0 0 320 150" aria-hidden="true" focusable="false">
+            <defs><linearGradient id="gP" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0885f"/><stop offset="1" stop-color="#c23d58"/></linearGradient></defs>
+            <rect width="320" height="150" fill="url(#gP)"/>
+            <circle cx="62" cy="75" r="36" fill="#7a4636"/><circle cx="160" cy="75" r="36" fill="#c4866b"/><circle cx="258" cy="75" r="36" fill="#f6cdb4"/>
+            <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M104 75h14M112 68l7 7-7 7"/><path d="M202 75h14M210 68l7 7-7 7"/></g>
+            <g fill="#fff"><path d="M258 22l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/><circle cx="30" cy="22" r="3"/></g>
+          </svg>
+        </div>
+        <div class="proc-body">
+          <span class="tag">Skin care</span>
+          <h3>Intimate-area pigmentation</h3>
+          <p>Medical-grade peels, topical or light-based treatment, chosen after a skin assessment.</p>
+          <p><strong>May help with:</strong> darker or uneven skin tone.</p>
+          <ul class="meta-chips"><li>20–30 min</li><li>Mild sensitivity</li><li>Short series</li></ul>
+        </div>
+      </article>
+
+      <article class="proc-card c4">
+        <div class="proc-art">
+          <svg viewBox="0 0 320 150" aria-hidden="true" focusable="false">
+            <defs><linearGradient id="gB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e8b230"/><stop offset="1" stop-color="#b3541e"/></linearGradient></defs>
+            <rect width="320" height="150" fill="url(#gB)"/>
+            <rect x="40" y="34" width="34" height="82" rx="14" fill="#fff" opacity=".9"/><rect x="40" y="62" width="34" height="54" rx="14" fill="#b5223f"/><rect x="36" y="28" width="42" height="12" rx="5" fill="#fff"/>
+            <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M96 75h26M114 67l8 8-8 8"/><path d="M206 75h26M224 67l8 8-8 8"/></g>
+            <circle cx="164" cy="75" r="34" fill="#fff" opacity=".92"/><circle cx="164" cy="75" r="6" fill="#b3541e"/>
+            <g fill="#e8b230"><circle cx="164" cy="50" r="6"/><circle cx="189" cy="75" r="6"/><circle cx="164" cy="100" r="6"/><circle cx="139" cy="75" r="6"/></g>
+            <path d="M268 40c14 22 24 34 24 48a24 24 0 0 1-48 0c0-14 10-26 24-48z" fill="#ffe08a" stroke="#fff" stroke-width="3"/>
+          </svg>
+        </div>
+        <div class="proc-body">
+          <span class="tag">PRP</span>
+          <h3>PRP intimate wellness</h3>
+          <p>Platelets from your own blood sample are applied to support tissue health.</p>
+          <p><strong>May help with:</strong> dryness and tissue quality. Research is still developing.</p>
+          <ul class="meta-chips"><li>45–60 min</li><li>Mild soreness</li><li>As advised</li></ul>
+        </div>
+      </article>
+
+      <article class="proc-card c5">
+        <div class="proc-art">
+          <svg viewBox="0 0 320 150" aria-hidden="true" focusable="false">
+            <defs><linearGradient id="gF" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1fa59c"/><stop offset="1" stop-color="#0f4f6b"/></linearGradient></defs>
+            <rect width="320" height="150" fill="url(#gF)"/>
+            <path d="M50 70c20 70 200 70 220 0" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
+            <path d="M80 72c20 44 140 44 160 0" fill="none" stroke="#9fe6dd" stroke-width="6" stroke-linecap="round"/>
+            <g fill="none" stroke="#ffe08a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M120 108V60M112 68l8-9 8 9"/><path d="M160 116V52M152 60l8-9 8 9"/><path d="M200 108V60M192 68l8-9 8 9"/></g>
+            <path d="M160 28c-14-10-10-20-2-20 4 0 2 4 2 4s-2-4 2-4c8 0 12 10-2 20z" fill="#fff"/>
+          </svg>
+        </div>
+        <div class="proc-body">
+          <span class="tag">Non-surgical</span>
+          <h3>Pelvic floor strengthening</h3>
+          <p>Guided exercises, with device-based muscle stimulation where suitable.</p>
+          <p><strong>May help with:</strong> urine leakage with cough or sneeze, and weakness after delivery.</p>
+          <ul class="meta-chips"><li>About 30 min</li><li>No downtime</li><li>Series as advised</li></ul>
+        </div>
+      </article>
+
+    </div>
+    <p class="art-note">Illustrations are simplified diagrams for education.</p>
+  </div>
+</section>
+
+<section class="section section-tint">
+  <div class="container">
+    <div class="section-head"><h2>How it works</h2></div>
+    <ol class="flow">
+      <li class="f1"><span>1</span><strong>Private consultation</strong><p>You talk, and are examined only with your consent.</p></li>
+      <li class="f2"><span>2</span><strong>Personal plan</strong><p>Options, sessions and cost explained honestly.</p></li>
+      <li class="f3"><span>3</span><strong>Gentle treatment</strong><p>Short, in-clinic sessions.</p></li>
+      <li class="f4"><span>4</span><strong>Follow-up</strong><p>Progress reviewed and advice given.</p></li>
+    </ol>
+    <aside class="callout callout-warn safe-note">
+      <p class="callout-title">Before you decide</p>
+      <p>Results vary and cannot be guaranteed, and evidence for energy-based treatments in this area is still evolving. Treatment is not advised during pregnancy or with an active genital infection, and unusual bleeding, pain or leakage should be checked first.</p>
+    </aside>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container narrow">
+    <h2>Common questions</h2>
+    <details class="faq"><summary>Is cosmetic gynecology surgery?</summary><p>No. The treatments here are non-surgical: no cuts, no stitches. Suitability is decided only after a private consultation.</p></details>
+    <details class="faq"><summary>Is a result guaranteed?</summary><p>No. Results vary from person to person, and no responsible clinic can promise a guaranteed outcome. Your doctor will explain what is realistic for you.</p></details>
+    <details class="faq"><summary>Who should avoid these treatments?</summary><p>Treatment is generally postponed during pregnancy, with an active genital infection, or with unexplained abnormal bleeding. These need to be assessed first.</p></details>
+  </div>
+</section>
+
+<section class="cta-band cta-vivid">
+  <div class="container">
+    <h2>Take the first step, privately and without pressure</h2>
+    <a class="btn btn-gold" href="/book?type=cosmetic">Book a Private Consultation</a>
+  </div>
+</section>

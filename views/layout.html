@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en-IN" data-theme="{{clinic.defaultTheme}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+{{noindex}}
+<link rel="canonical" href="{{canonical}}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{clinic.name}}">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:url" content="{{canonical}}">
+<meta property="og:image" content="{{siteUrl}}/img/logo.png">
+<meta name="theme-color" content="#5a1652">
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script>try{var _t=localStorage.getItem("wc-theme");if(_t==="classic"||_t==="bloom"||_t==="mint")document.documentElement.setAttribute("data-theme",_t)}catch(e){}</script>
+<link rel="stylesheet" href="/css/style.css">
+{{jsonld}}
+</head>
+<body class="{{bodyClass}}">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/" aria-label="{{clinic.name}} home">
+      <img class="brand-logo" src="/img/logo-sm.png" width="56" height="56" alt="Dr. Aaditi Acharya's Wellness Clinic logo">
+      <span class="brand-text"><strong>{{clinic.name}}</strong></span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+      <span class="when-closed">[[menu]]</span><span class="when-open">[[close]]</span>
+    </button>
+    <nav id="site-nav" class="nav" aria-label="Main">
+      <ul>{{nav}}</ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+{{content}}
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <p class="footer-brand">{{clinic.name}}</p>
+      <p>{{clinic.doctor}}<br>{{clinic.doctorQualifications}}<br>{{clinic.doctorRole}}</p>
+      <p class="small">{{clinic.registration}}</p>
+    </div>
+    <div>
+      <p class="footer-h">Visit us</p>
+      <p>{{clinic.address.line1}},<br>{{clinic.address.line2}},<br>{{clinic.address.city}} - {{clinic.address.pin}}</p>
+      <p><a href="tel:{{clinic.telHref}}">{{clinic.phoneDisplay}}</a></p>
+    </div>
+    <div>
+      <p class="footer-h">Clinic timings</p>
+      <p>Monday to Saturday<br>{{clinic.hoursText}}<br><strong>Sunday: Closed</strong></p>
+    </div>
+    <div>
+      <p class="footer-h">Quick links</p>
+      <ul class="footer-links">
+        <li><a href="/book">Book Appointment</a></li>
+        <li><a href="/articles">Women's Health Articles</a></li>
+        <li><a href="/cosmetic-gynecology">Cosmetic Gynecology</a></li>
+        <li><a href="/privacy">Privacy Policy</a></li>
+        <li><a href="/disclaimer">Medical Disclaimer</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p class="fb-links"><a href="/privacy">Privacy</a> · <a href="/disclaimer">Disclaimer</a></p>
+    <p class="fb-text">&copy; <span data-year>2026</span> {{clinic.name}}. Information on this website is for general awareness and is not a substitute for a medical consultation. In an emergency, go to the nearest hospital.</p>
+  </div>
+</footer>
+
+<nav class="mobile-bar" aria-label="Quick actions">
+  <a href="tel:{{clinic.telHref}}">[[phone]]<span>Call</span></a>
+  <a href="https://wa.me/{{clinic.whatsapp}}" rel="noopener">[[chat]]<span>WhatsApp</span></a>
+  <a class="mobile-book" href="/book">[[calendar]]<span>Book</span></a>
+</nav>
+
+<div class="dock" role="group" aria-label="Page options">
+  <button type="button" class="dock-btn" id="music-btn" aria-pressed="false" title="Play soft background music">[[music]]<span>Music</span></button>
+  <button type="button" class="dock-btn" id="theme-btn" title="Switch design">[[palette]]<span>Design</span></button>
+</div>
+
+<script>window.CLINIC={{clinicJson}};</script>
+<script src="/js/site.js" defer></script>
+<script src="/js/extras.js" defer></script>
+{{scripts}}
+</body>
+</html>

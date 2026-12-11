@@ -1,0 +1,62 @@
+<section class="page-hero">
+  <div class="container">
+    <p class="eyebrow">Contact</p>
+    <h1>Find us in Laxmi Nagar</h1>
+    <p class="lead">Easy to reach, opposite Metro Pillar No. 43 on Vikas Marg.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container contact-grid">
+    <div>
+      <div class="card">
+        <h2 class="h3">{{clinic.name}}</h2>
+        <p>[[pin]] {{clinic.address.line1}},<br><span class="indent">{{clinic.address.line2}},</span><br><span class="indent">{{clinic.address.city}} - {{clinic.address.pin}}</span></p>
+        <p>[[phone]] <a href="tel:{{clinic.telHref}}">{{clinic.phoneDisplay}}</a></p>
+        <p>[[chat]] <a href="https://wa.me/{{clinic.whatsapp}}" rel="noopener">Message on WhatsApp</a></p>
+        {{clinic.emailBlock}}
+        <div class="btn-row">
+          <a class="btn btn-primary" href="/book">Book Appointment</a>
+          <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination={{clinic.mapQuery}}" target="_blank" rel="noopener">Get Directions</a>
+        </div>
+      </div>
+      <div class="card">
+        <h2 class="h3">Clinic timings</h2>
+        <table class="timings">
+          <tbody>
+            <tr><th scope="row">Monday – Saturday</th><td>{{clinic.hoursText}}</td></tr>
+            <tr><th scope="row">Sunday</th><td><strong>Closed</strong></td></tr>
+          </tbody>
+        </table>
+        <p class="status-pill" data-open-status aria-live="polite">Checking clinic hours…</p>
+      </div>
+      <div class="card">
+        <h2 class="h3">How to reach</h2>
+        <ul class="ticks">
+          <li>The clinic is on the first floor of building B-14, Vikas Marg.</li>
+          <li>It is opposite Metro Pillar No. 43, near Laxmi Nagar Metro Station (Blue Line).</li>
+          <li>Auto and e-rickshaws are easily available along Vikas Marg.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div>
+      <div class="map-wrap map-tall">
+        <iframe title="Map showing Wellness Clinic, Laxmi Nagar, Delhi" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q={{clinic.mapQuery}}&output=embed"></iframe>
+      </div>
+      <div class="card form-card" id="contact-card">
+        <h2 class="h3">Send a message</h2>
+        <form id="contact-form" novalidate>
+          <div class="field"><label for="c-name-in">Name <span class="req" aria-hidden="true">*</span></label><input id="c-name-in" name="name" type="text" autocomplete="name" maxlength="80" required></div>
+          <div class="field"><label for="c-phone-in">Mobile number <span class="req" aria-hidden="true">*</span></label><input id="c-phone-in" name="phone" type="tel" inputmode="numeric" maxlength="16" required></div>
+          <div class="field"><label for="c-msg-in">Message <span class="req" aria-hidden="true">*</span></label><textarea id="c-msg-in" name="message" rows="4" maxlength="600" required></textarea><p class="help">Please do not share detailed medical history here.</p></div>
+          <div class="hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+          <label class="check"><input type="checkbox" name="consent"> <span>I agree to be contacted about this message. See the <a href="/privacy" target="_blank">Privacy Policy</a>.</span></label>
+          <p class="form-error" id="contact-error" role="alert" hidden></p>
+          <button class="btn btn-primary" type="submit">Send Message</button>
+        </form>
+        <p id="contact-done" role="status" hidden><strong>Thank you.</strong> Your message has been received and the clinic will call you back.</p>
+      </div>
+    </div>
+  </div>
+</section>

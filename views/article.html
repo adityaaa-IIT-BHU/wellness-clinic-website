@@ -1,0 +1,26 @@
+<section class="page-hero article-hero">
+  <div class="container narrow">
+    <p class="crumbs"><a href="/articles">Women's Health Articles</a> › {{a.category}}</p>
+    <h1>{{a.title}}</h1>
+    <p class="meta">{{a.readingTime}} read · Updated {{a.updated}} · Reviewed by {{clinic.doctor}} ({{clinic.doctorQualifications}})</p>
+  </div>
+</section>
+
+<article class="section">
+  <div class="container narrow prose article-body">
+    {{body}}
+    <aside class="callout callout-cta">
+      <p class="callout-title">Talk to the doctor</p>
+      <p>Every body is different. If anything in this article sounds familiar, {{clinic.doctor}} can help you understand what it means for you.</p>
+      <a class="btn btn-primary" href="/book?type={{a.bookType}}">Book Appointment</a>
+    </aside>
+    <p class="disclaimer-note">This article is for general information and does not replace a medical consultation. In an emergency, go to the nearest hospital. <a href="/disclaimer">Read the full disclaimer</a>.</p>
+  </div>
+</article>
+
+<section class="section section-tint">
+  <div class="container">
+    <div class="section-head"><h2>More from Women's Health</h2></div>
+    <div class="grid grid-3">{{related}}</div>
+  </div>
+</section>

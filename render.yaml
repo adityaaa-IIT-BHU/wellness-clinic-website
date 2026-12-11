@@ -1,0 +1,28 @@
+# Render Blueprint: Dashboard -> New -> Blueprint -> pick this repo.
+services:
+  - type: web
+    name: wellness-clinic
+    runtime: node
+    plan: free            # Free plan: files are wiped on every restart/redeploy, so bookings are NOT kept.
+    buildCommand: npm install
+    startCommand: node server.js
+    healthCheckPath: /
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: TRUST_PROXY
+        value: "1"
+      - key: ADMIN_USER
+        value: admin
+      - key: ADMIN_PASS
+        sync: false       # Render asks for this when you create the service
+      - key: SITE_URL
+        sync: false       # e.g. https://wellness-clinic.onrender.com
+      - key: DATA_DIR
+        value: ./data     # change to /var/data if you add the disk below
+    # To keep bookings permanently, switch to a paid plan and add a disk:
+    # plan: starter
+    # disk:
+    #   name: data
+    #   mountPath: /var/data
+    #   sizeGB: 1

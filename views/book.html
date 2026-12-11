@@ -1,0 +1,102 @@
+<section class="page-hero">
+  <div class="container">
+    <p class="eyebrow">Book Appointment</p>
+    <h1>Request an appointment</h1>
+    <p class="lead">Choose a day and time that suits you. The clinic will confirm by call or WhatsApp.</p>
+  </div>
+</section>
+
+{{bookTabs}}
+
+<section class="section" id="panel-clinic">
+  <div class="container book-grid">
+    <div class="card form-card" id="booking-card">
+      <form id="booking-form" novalidate>
+        <div class="field-row">
+          <div class="field">
+            <label for="name">Full name <span class="req" aria-hidden="true">*</span></label>
+            <input id="name" name="name" type="text" autocomplete="name" required maxlength="80">
+          </div>
+          <div class="field">
+            <label for="phone">Mobile number <span class="req" aria-hidden="true">*</span></label>
+            <input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="10-digit mobile number" required maxlength="16">
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="email">Email <span class="opt">(optional)</span></label>
+            <input id="email" name="email" type="email" autocomplete="email" maxlength="120">
+          </div>
+          <div class="field">
+            <label for="age">Age <span class="opt">(optional)</span></label>
+            <input id="age" name="age" type="number" inputmode="numeric" min="1" max="120">
+          </div>
+        </div>
+        <div class="field">
+          <label for="visitType">Reason for visit <span class="req" aria-hidden="true">*</span></label>
+          <select id="visitType" name="visitType" required>
+            <option value="">Select…</option>
+            {{visitOptions}}
+          </select>
+        </div>
+        <div class="field">
+          <label for="date">Preferred date <span class="req" aria-hidden="true">*</span></label>
+          <input id="date" name="date" type="date" required aria-describedby="date-help">
+          <p class="help" id="date-help">Monday to Saturday. The clinic is closed on Sundays.</p>
+        </div>
+        <fieldset class="field slots-field">
+          <legend>Preferred time <span class="req" aria-hidden="true">*</span></legend>
+          <input type="hidden" name="time" id="time">
+          <p class="help" id="slots-msg" role="status" aria-live="polite">Choose a date to see available times.</p>
+          <div id="slots"></div>
+        </fieldset>
+        <div class="field">
+          <label for="note">Short note <span class="opt">(optional)</span></label>
+          <textarea id="note" name="note" rows="3" maxlength="300" aria-describedby="note-help"></textarea>
+          <p class="help" id="note-help">Please do not share detailed medical history here. You can discuss it with the doctor at your visit.</p>
+        </div>
+        <!-- honeypot: real visitors never see or fill this -->
+        <div class="hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+        <label class="check"><input type="checkbox" id="consent" name="consent"> <span>I agree that {{clinic.name}} may contact me by phone, WhatsApp or email about this appointment. See the <a href="/privacy" target="_blank">Privacy Policy</a>.</span></label>
+        <p class="form-error" id="form-error" role="alert" hidden></p>
+        <button class="btn btn-primary btn-block" type="submit" id="submit-btn">Request Appointment</button>
+        <p class="help center">This is a request. Your appointment is confirmed once the clinic contacts you.</p>
+      </form>
+
+      <div id="confirmation" hidden tabindex="-1">
+        <div class="confirm-icon" aria-hidden="true">[[check]]</div>
+        <h2>Request received</h2>
+        <p>Thank you, <strong id="c-name"></strong>. Your appointment request is noted.</p>
+        <dl class="facts confirm-facts">
+          <div><dt>Reference</dt><dd id="c-ref"></dd></div>
+          <div><dt>Date</dt><dd id="c-date"></dd></div>
+          <div><dt>Time</dt><dd id="c-time"></dd></div>
+        </dl>
+        <p>The clinic will confirm by call or WhatsApp. You can also speed this up:</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" id="c-wa" href="#" rel="noopener" target="_blank">[[chat]] Confirm on WhatsApp</a>
+          <a class="btn btn-ghost" href="tel:{{clinic.telHref}}">[[phone]] Call the clinic</a>
+        </div>
+        <p class="help">Please bring previous reports and prescriptions. Need to change the time? Call {{clinic.phoneDisplay}} with your reference.</p>
+      </div>
+    </div>
+
+    <aside class="side">
+      <div class="card">
+        <h2 class="h3">Clinic details</h2>
+        <p>[[pin]] {{clinic.address.line1}}, {{clinic.address.line2}}, {{clinic.address.city}} - {{clinic.address.pin}}</p>
+        <p>[[clock]] Mon – Sat<br><span class="indent">{{clinic.hoursText}}</span><br><span class="indent"><strong>Sunday: Closed</strong></span></p>
+        <p>[[phone]] <a href="tel:{{clinic.telHref}}">{{clinic.phoneDisplay}}</a></p>
+        <p class="status-pill" data-open-status aria-live="polite">Checking clinic hours…</p>
+      </div>
+      <div class="card">
+        <h2 class="h3">In an emergency</h2>
+        <p>For heavy bleeding, severe pain, or pregnancy emergencies, please go to the nearest hospital emergency department right away. Do not wait for an online confirmation.</p>
+      </div>
+    </aside>
+  </div>
+</section>
+
+{{embedPanel}}
+
+{{online}}

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Admin | {{clinic.name}}</title>
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="admin">
+<header class="site-header"><div class="container header-inner"><span class="brand"><img class="brand-logo" src="/img/logo-sm.png" width="56" height="56" alt=""><span class="brand-text"><strong>{{clinic.name}}</strong><small>Appointments dashboard</small></span></span><a class="btn btn-ghost" href="/">View website</a></div></header>
+<main class="container admin-main">
+  <h1>Appointments</h1>
+  <div class="card admin-filters">
+    <label>Date <input type="date" id="f-date"></label>
+    <label>Status
+      <select id="f-status"><option value="">All</option><option>Requested</option><option>Confirmed</option><option>Completed</option><option>Cancelled</option></select>
+    </label>
+    <label class="check inline"><input type="checkbox" id="f-all"> Include past dates</label>
+    <button class="btn btn-ghost" id="f-clear" type="button">Clear</button>
+    <a class="btn btn-primary" href="/api/admin/bookings.csv">Export CSV</a>
+  </div>
+  <p id="admin-summary" class="muted" role="status"></p>
+  <div class="table-wrap">
+    <table class="admin-table">
+      <thead><tr><th>Date</th><th>Time</th><th>Patient</th><th>Phone</th><th>Reason</th><th>Note</th><th>Ref</th><th>Status</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+  <h2>Messages</h2>
+  <div class="table-wrap">
+    <table class="admin-table">
+      <thead><tr><th>Received</th><th>Name</th><th>Phone</th><th>Message</th></tr></thead>
+      <tbody id="msg-rows"></tbody>
+    </table>
+  </div>
+</main>
+<script src="/js/admin.js"></script>
+</body>
+</html>

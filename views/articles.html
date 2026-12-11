@@ -1,0 +1,33 @@
+<section class="page-hero">
+  <div class="container">
+    <p class="eyebrow">Women's Health Articles</p>
+    <h1>PCOD/PCOS, Menopause &amp; Infertility, explained</h1>
+    <p class="lead">Clear, caring guides written for patients and reviewed by {{clinic.doctor}}. Use them to prepare for your visit, not to replace it.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="filter-bar">
+      <div class="pills" role="group" aria-label="Filter articles by topic">
+        <button type="button" class="pill-btn is-active" data-filter="all">All</button>
+        <button type="button" class="pill-btn" data-filter="pcos">PCOD/PCOS</button>
+        <button type="button" class="pill-btn" data-filter="menopause">Menopause</button>
+        <button type="button" class="pill-btn" data-filter="infertility">Infertility</button>
+      </div>
+      <label class="search"><span class="sr-only">Search articles</span>
+        [[search]]<input id="article-search" type="search" placeholder="Search articles" autocomplete="off">
+      </label>
+    </div>
+    <div class="grid grid-3" id="article-grid">{{articleCards}}</div>
+    <p id="no-results" class="muted" hidden>No articles match your search.</p>
+    <p class="disclaimer-note">These articles are for general information only. See our <a href="/disclaimer">medical disclaimer</a>.</p>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="container">
+    <h2>Have questions about your own health?</h2>
+    <a class="btn btn-light" href="/book">Book Appointment</a>
+  </div>
+</section>

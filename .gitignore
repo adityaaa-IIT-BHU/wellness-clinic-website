@@ -1,0 +1,11 @@
+# Secrets and settings
+.env
+.env.*
+!.env.example
+
+# Patient bookings and messages: never commit
+data/*
+!data/.gitkeep
+
+node_modules/
+.DS_Store

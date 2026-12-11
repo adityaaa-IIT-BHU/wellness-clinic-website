@@ -1,0 +1,109 @@
+{
+  "name": "Wellness Clinic",
+  "tagline": "Compassionate women's healthcare in Laxmi Nagar",
+  "doctor": "Dr. Aaditi Acharya",
+  "doctorQualifications": "MBBS, DGO, Diploma in Cosmetic Gynecology",
+  "doctorRole": "Obstetrician & Gynaecologist",
+  "registration": "Delhi Medical Council Reg. No. 32613",
+  "experienceYears": 15,
+  "languages": "English, Hindi, Kannada",
+  "phone": "+91 98106 88755",
+  "phoneDisplay": "+91 98106 88755",
+  "telHref": "+919810688755",
+  "whatsapp": "919810688755",
+  "email": "",
+  "address": {
+    "line1": "B-14 (First Floor), Vikas Marg",
+    "line2": "Opposite Metro Pillar No. 43, Laxmi Nagar",
+    "city": "Delhi",
+    "pin": "110092"
+  },
+  "sessions": [
+    {
+      "start": "10:30",
+      "end": "13:00",
+      "label": "Morning"
+    },
+    {
+      "start": "17:30",
+      "end": "20:00",
+      "label": "Evening"
+    }
+  ],
+  "openDays": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "slotMinutes": 15,
+  "maxAdvanceDays": 30,
+  "visitTypes": [
+    "Gynecology consultation",
+    "Pregnancy care",
+    "Infertility consultation",
+    "PCOD / PCOS",
+    "Menopause",
+    "Cosmetic Gynecology consultation",
+    "Follow-up",
+    "Other"
+  ],
+  "onlinePlatforms": [
+    {
+      "name": "Practo",
+      "url": "https://www.practo.com/delhi/doctor/dr-aaditi-acharya-sharma-gynecologist-obstetrician?practice_id=1156417&specialization=Gynecologist/Obstetrician&referrer=doctor_listing&page_uid=null",
+      "cta": "Book on Practo",
+      "note": ""
+    },
+    {
+      "name": "MediBuddy",
+      "url": "https://www.medibuddy.in/doctor-consultations/delhi/gynecology/aaditi-sharma-19503",
+      "cta": "Book on MediBuddy",
+      "note": "Cashless for corporate employees"
+    },
+    {
+      "name": "Bajaj Finserv Health",
+      "url": "https://www.bajajfinservhealth.in/doctor/east-delhi/gynaecologist-and-obstetrician/dr-aaditi-sharma",
+      "cta": "Book on Bajaj Finserv Health",
+      "note": ""
+    },
+    {
+      "name": "HealthPlix",
+      "url": "https://book.healthplix.com/dr-aaditi-sharma-acharya-obstetrician-gynaecologist-laxmi-nagar-new-delhi#",
+      "cta": "Book on HealthPlix",
+      "note": ""
+    },
+    {
+      "name": "Air Doctor",
+      "url": "https://air-dr.com/v3/doctors/Dr-Aaditi-S/1025008?specialty=gynecologist&location-type=clinic-visit",
+      "cta": "Book on Air Doctor",
+      "note": "For international insured travellers"
+    },
+    {
+      "name": "VisitHealth",
+      "url": "https://www.visit.health",
+      "cta": "Book on VisitHealth",
+      "note": "TODO: paste Dr. Aaditi's own VisitHealth profile link here (currently the VisitHealth home page)"
+    }
+  ],
+  "corporateCompanies": "TCS, HCL, Accenture, PW and many other companies",
+  "laserName": "HEAGER Sabrina",
+  "social": {
+    "instagram": "",
+    "facebook": "",
+    "youtube": ""
+  },
+  "addressShort": "B-14, Vikas Marg, Laxmi Nagar, Delhi",
+  "registrationShort": "DMC Reg. No. 32613",
+  "defaultTheme": "bloom",
+  "musicSrc": "",
+  "embedBooking": {
+    "enabled": true,
+    "tabLabel": "Book on HealthPlix",
+    "url": "https://book.healthplix.com/dr-aaditi-sharma-acharya-obstetrician-gynaecologist-laxmi-nagar-new-delhi#",
+    "defaultTab": "clinic",
+    "mode": "link"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "wellness-clinic-website",
+  "version": "1.6.0",
+  "private": true,
+  "description": "Website for Wellness Clinic (Dr. Aaditi Acharya), Laxmi Nagar, Delhi",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "optionalDependencies": {
+    "nodemailer": "^6.9.0"
+  }
+}

@@ -1,0 +1,70 @@
+<section class="page-hero">
+  <div class="container">
+    <p class="eyebrow">About the doctor</p>
+    <h1>{{clinic.doctor}}</h1>
+    <p class="lead">{{clinic.doctorRole}} · {{clinic.doctorQualifications}}</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container doctor-grid">
+    <figure class="about-photo">
+      <img src="/img/dr-aaditi-acharya.jpg" width="800" height="800" loading="eager" alt="Dr. Aaditi Acharya, Obstetrician and Gynaecologist">
+      <figcaption><strong>{{clinic.doctor}}</strong><span>{{clinic.doctorQualifications}}</span></figcaption>
+    </figure>
+    <div class="prose">
+      <p>{{clinic.doctor}} is an Obstetrician and Gynaecologist practising at {{clinic.name}} in Laxmi Nagar, Delhi. She has {{clinic.experienceYears}} years of experience in women's healthcare and sees patients from adolescence through pregnancy to menopause.</p>
+      <p>She has a special interest in infertility treatment, helping couples understand their situation, complete the right tests in the right order and choose a treatment plan that fits them. She also holds a Diploma in Cosmetic Gynecology and offers non-surgical cosmetic gynecology procedures in a private and respectful setting.</p>
+      <p>Dr. Aaditi believes good care starts with listening. She explains findings in plain language, involves patients in decisions, and consults in English, Hindi and Kannada.</p>
+      <a class="btn btn-primary" href="/book">Book Appointment</a>
+    </div>
+  </div>
+</section>
+
+<section class="section section-tint">
+  <div class="container grid grid-2">
+    <div class="card">
+      <h2 class="h3">Qualifications &amp; registration</h2>
+      <ul class="ticks">
+        <li>MBBS, Kasturba Medical College (Manipal)</li>
+        <li>DGO (Diploma in Obstetrics &amp; Gynaecology), Kasturba Medical College (Manipal)</li>
+        <li>Diploma in Cosmetic Gynecology</li>
+        <li>{{clinic.registration}}</li>
+      </ul>
+      <!-- TODO (confirm with doctor): add the institution and year of the Diploma in Cosmetic Gynecology. -->
+    </div>
+    <div class="card">
+      <h2 class="h3">Areas of care</h2>
+      <ul class="ticks">
+        <li>Pregnancy care and obstetrics</li>
+        <li>Infertility evaluation and treatment, ovulation study</li>
+        <li>PCOD / PCOS and menstrual problems</li>
+        <li>Menopause and adolescent-to-adult women's health</li>
+        <li>Pelvic and abdominal ultrasound</li>
+        <li>Non-surgical cosmetic gynecology</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container narrow">
+    <h2>Experience</h2>
+    <p>Dr. Aaditi has worked in obstetrics and gynaecology across hospital and community settings, including a senior residency, work with the non-profit organisation Parivar Seva, and as a gynaecologist at R. S. Grover Memorial Hospital, Delhi.</p>
+    <!-- TODO (confirm with doctor): verify the hospital/organisation names and dates before publishing. -->
+    <h2>What to expect at your first visit</h2>
+    <ol class="steps">
+      <li><strong>A conversation first.</strong> You will be asked about your concerns, periods, medical history, medicines and any earlier reports.</li>
+      <li><strong>A gentle examination, only if needed.</strong> Examinations and scans are explained beforehand, and you can ask to pause at any time.</li>
+      <li><strong>A clear plan.</strong> Tests, treatment options, costs and next steps are explained so you can decide with confidence.</li>
+    </ol>
+    <p><strong>Languages:</strong> {{clinic.languages}}</p>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="container">
+    <h2>Book a consultation with Dr. Aaditi Acharya</h2>
+    <a class="btn btn-light" href="/book">Book Appointment</a>
+  </div>
+</section>
